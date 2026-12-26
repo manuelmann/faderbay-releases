@@ -3,6 +3,19 @@
     <channel>
         <title>FaderBay</title>
         <item>
+            <title>1.11.0</title>
+            <pubDate>Sat, 26 Dec 2026 23:24:50 +0100</pubDate>
+            <sparkle:version>23</sparkle:version>
+            <sparkle:shortVersionString>1.11.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://manuelmann.github.io/faderbay-releases/FaderBay-1.11.0.dmg" length="3583215" type="application/octet-stream" sparkle:edSignature="ujJU1yY8eeccHZ6qapa+XF0ihJrKXIrMaJDtT9ZQ3nVjbt9dWFDDDwaGaKPdTnPF3zL6DZvBa8cGCWhprGhICg=="/>
+            <sparkle:deltas>
+                <enclosure url="https://manuelmann.github.io/faderbay-releases/FaderBay23-22.delta" sparkle:deltaFrom="22" length="271122" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="6wXOB+udQwHfKn8GwHyGp/Mw+qkwPsyTrmS4u3x9j0Y54OSHjEJKw6Y3O+kZte14jJ1HR0r64MBrg4RI9D3zDg=="/>
+                <enclosure url="https://manuelmann.github.io/faderbay-releases/FaderBay23-21.delta" sparkle:deltaFrom="21" length="308306" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="1zeLWhTo++6Su4SmKoZcL3+0elFYF6UsDspUagyP9rrRlTt7t+A8j7qvvAAZaTi4NbaYygFUyEMWGQne5ApnCQ=="/>
+                <enclosure url="https://manuelmann.github.io/faderbay-releases/FaderBay23-20.delta" sparkle:deltaFrom="20" length="812974" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="4p97HXMO/pQVtELeUPUIJox12Vf1G2457o24aNp0YNkoL7iGS0gewSTKytuG3mOkHA5ftujOJHBmQll8vw9GAg=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.10.2</title>
             <pubDate>Tue, 01 Dec 2026 14:18:15 +0100</pubDate>
             <sparkle:version>22</sparkle:version>
